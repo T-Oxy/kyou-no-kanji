@@ -13,5 +13,14 @@ window.KANJI_DATA = [
       mine: { char: "字" },
       physical: { image: null }
     }
+  },
+  {
+    date: "2026-11-29",
+    slots: {
+      world: { char: "選", reason: "「選」は「えらぶ」を意味する漢字である。この日、スペインでは総選挙の投開票が行われ、8年続いたサンチェス左派政権の去就と、極右政党ヴォックスが初めて政権入りするかどうかが注目された。台湾でも統一地方選挙が行われ、台北市長選では現職が勝利した。世界のあちこちで人々が一票を投じ、未来を「選んだ」一日を、この一字に象徴する。", sources: [{ label: "Spain Votes; Israel Unity Talks Begin: world news, November 29, 2026 — One Turn", url: "https://oneturn.news/day/2026-11-29/" }, { label: "Spain heads to polls with far right in sight of power — Rappler", url: "https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/" }] },
+      japan: { char: "復", reason: "7月の熊本地震から4カ月を迎えた。商工業の被害は1559億円に上り、その8割超を中小企業が占めた。大きな被害を受けた日本製紙八代工場が紙・パルプ生産の再開を断念し、地震の影響で職を失った人も約590人に上る。一方、県議会では復旧・復興費を盛り込んだ補正予算案が提出された。被災地の暮らしと産業を再び立ち上がらせる「復」への歩みが続く一日を、この一字に象徴する。", sources: [{ label: "11月29日 ニュースの要点 — 朝日新聞", url: "https://www.asahi.com/pickup-news-summary/20261129/" }, { label: "熊本県議会11月定例会が開会 地震からの復旧・復興に向け約372億円の補正予算案など提出 — FNNプライムオンライン", url: "https://www.fnn.jp/articles/-/1160956" }] },
+      mine: { char: "整" },
+      physical: { image: null }
+    }
   }
 ];
