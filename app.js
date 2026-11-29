@@ -201,7 +201,7 @@
     document.querySelectorAll(".view-btn").forEach(function (b) {
       b.classList.toggle("active", b.dataset.view === name);
     });
-    ["day", "archive", "timeline", "memo"].forEach(function (v) {
+    ["day", "archive", "timeline", "about"].forEach(function (v) {
       document.getElementById("view-" + v).hidden = v !== name;
     });
     if (name === "archive") renderArchive();
