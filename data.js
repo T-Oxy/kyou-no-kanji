@@ -38,7 +38,7 @@ window.KANJI_DATA = [
       world: { char: "訪", reason: "「訪」は「おとずれる」「たずねる」を意味する漢字である。この日、北朝鮮の金正恩総書記が中国を公式訪問し、北京で習近平国家主席と会談した。北朝鮮の指導者による中国への公式訪問は44年ぶりで、装甲列車で到着した金総書記は人民大会堂で歓迎を受けた。核保有国としての地位を高める北朝鮮と、米朝対話の行方も絡むなか、隣国への「訪れ」が世界の注目を集めた一日を、この一字に象徴する。", sources: [{ label: "Kim Visits Beijing; Estonia Seals Border: world news, December 1, 2026 — One Turn", url: "https://oneturn.news/day/2026-12-01/" }, { label: "Kyodo News Digest: Dec. 1", url: "https://english.kyodonews.net/articles/-/93074" }] },
       japan: { char: "書", reason: "「書」は「かく」「文字を記す」を意味する漢字である。この日、中国・厦門で開かれたユネスコ政府間委員会で、日本の「書道」が無形文化遺産に登録されることが決まった。筆・墨・硯・紙を用い、伝統的な筆遣いで文字を表現する営みが、国内24件目の無形文化遺産として世界に認められた。文字を「書く」ことそのものが文化として称えられた一日を、この一字に象徴する。", sources: [{ label: "Kyodo News Digest: Dec. 1", url: "https://english.kyodonews.net/articles/-/93074" }, { label: "日本の「書道」が無形文化遺産に登録決定 国内24件目 — 産経ニュース", url: "https://www.sankei.com/article/20261201-P2XWKNY4JVPDXF2D7G75XNGRZM/?outputType=asynd" }] },
       mine: { char: "決" },
-      physical: { image: null }
+      physical: { image: "2026-12-01.png" }
     }
   }
 ];
