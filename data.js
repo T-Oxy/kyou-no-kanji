@@ -40,5 +40,14 @@ window.KANJI_DATA = [
       mine: { char: "決" },
       physical: { image: "2026-12-01.png" }
     }
+  },
+  {
+    date: "2026-12-02",
+    slots: {
+      world: { char: "投", reason: "「投」は「なげる」「投資する」を意味する漢字である。この日、米バークシャー・ハサウェイは、ウォーレン・バフェット氏が96歳で死去したと発表した。2025年末に最高経営責任者を退き、2026年9月には会長職も譲っていた「投資の神様」。半世紀以上にわたり市場と向き合い、多くの人々の投資の手本となった男の時代が幕を閉じた一日を、この一字に象徴する。", sources: [{ label: "Berkshire Hathaway says Warren Buffett has passed away at 96 — Reuters", url: "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/" }, { label: "Warren Buffett, legendary investor, dies at 96 — CNN", url: "https://www.cnn.com/2026/12/01/economy/warren-buffett-obituary?cid=external-feeds_iluminar_meta" }] },
+      japan: { char: "減", reason: "「減」は「へらす」を意味する漢字である。衆院比例代表の定数を31削減し、総定数を465から434とする選挙制度改革法案が衆院を通過し、成立すれば戦後最大の削減幅となる。一方、消費税減税関連法案も参院に送られ、この日、高市首相は12日の会期末までの成立を指示した。議席を「減らす」ことと、税を「減らす」こと。二つの「減」が国会の中心にあった一日を、この一字に象徴する。", sources: [{ label: "議員定数削減法案が衆院通過 比例31議席減（TBS NEWS DIG）", url: "https://news.infoseek.co.jp/article/tbs_3126610/" }, { label: "高市首相、会期内の法案成立を指示（毎日新聞）", url: "https://home.kingsoft.jp/news/news/mainichi/20261202k0000m010261000c.html" }] },
+      mine: { char: "定" },
+      physical: { image: "2026-12-02.png" }
+    }
   }
 ];
