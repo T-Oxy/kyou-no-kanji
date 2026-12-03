@@ -49,5 +49,14 @@ window.KANJI_DATA = [
       mine: { char: "定" },
       physical: { image: "2026-12-02.png" }
     }
+  },
+  {
+    date: "2026-12-03",
+    slots: {
+      world: { char: "開", reason: "「開」は「ひらく」「あける」を意味する漢字である。この日、米上院はエプスタイン元被告をめぐる司法省の記録の追加公開を迫る法案「エプスタイン・ファイル透明性法2」を全会一致で可決し、法案はトランプ大統領のもとへ送られた。下院では前日に419対4の大差で可決されており、被害者や州司法長官、議員が、公開されなかった記録の開示を裁判所に求められる仕組みも盛り込まれた。長く閉ざされてきた記録が、なお開かれるかどうか。扉の前に立った一日を、この一字に象徴する。", sources: [{ label: "Senate unanimously passes new Epstein files bill, sending it to Trump to sign — CNN", url: "https://www.cnn.com/2026/12/02/politics/senate-epstein-files-bill-trump?cid=external-feeds_iluminar_meta" }, { label: "US Congress passes bill to compel release of Epstein files — NHK World", url: "https://www3.nhk.or.jp/nhkworld/news/20261203de85756/" }] },
+      japan: { char: "警", reason: "「警」は「いましめる」「用心する」を意味する漢字である。この日、中国軍が東シナ海で戦闘即応パトロールを実施したと発表したことを受け、政府は「日本が挑発行為をした」との中国側の主張を受け入れられないと反論した。木原官房長官は記者会見で、自衛隊の活動は国内法と国際法に基づく正当なものだと強調し、日本は引き続き警戒に当たる姿勢を示した。海の向こうの動きに、身構えて目を凝らした一日を、この一字に象徴する。", sources: [{ label: "【速報】政府、中国側主張に反論 「日本が挑発」受け入れず — 47NEWS", url: "https://www.47news.jp/15324085.html" }, { label: "Japan remains on alert after Chinese air patrols — Rappler", url: "https://www.rappler.com/world/asia-pacific/japan-alert-chinese-air-patrols/" }] },
+      mine: { char: "公" },
+      physical: { image: "2026-12-03.png" }
+    }
   }
 ];
