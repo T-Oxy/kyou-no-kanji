@@ -58,5 +58,14 @@ window.KANJI_DATA = [
       mine: { char: "公" },
       physical: { image: "2026-12-03.png" }
     }
+  },
+  {
+    date: "2026-12-04",
+    slots: {
+      world: { char: "封", reason: "「封」は「とざす」「ふうじる」を意味する漢字である。この日、イラン革命防衛隊は、ホルムズ海峡で木曜夜以降、タンカー3隻が機雷に触れて爆発・炎上したと発表した。米軍によるイランへの海上封鎖が続くなか、米中央軍はこれまでに商業船163隻を追い返したと明らかにした。フーシ派がサウジアラビアの首都リヤドへ向けたミサイルは、防空網に迎撃された。世界の動脈である海峡が、少しずつ封じられていった一日を、この一字に象徴する。", sources: [{ label: "Middle East Escalates: Iran Reports Tanker Blasts, Saudi Arabia Intercepts Houthi Missile — Gulf News", url: "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828" }, { label: "Latest India & World News Today LIVE updates: December 4, 2026 — WION", url: "https://www.wionews.com/world/live-blog-latest-india-world-news-today-live-updates-december-4-jensen-huang-nvidia-ceo-trump-delimitation-democrats-1796357620095/amp" }] },
+      japan: { char: "認", reason: "「認」は「みとめる」を意味する漢字である。この日、フランスで結婚した日本人女性とフランス人女性の同性カップルについて、神戸家庭裁判所尼崎支部が「婚姻は日本でも有効に成立している」と判断したことが報じられた。審判は12月1日付で、尼崎市に婚姻証書の受理を命じた。海外で成立した同性婚を日本の戸籍法上も有効と認めた司法判断は初めてとみられる。政府はこの日、憲法は同性間の婚姻成立を想定していないとの認識を示した。裁判所が一組の婚姻を「認めた」一日を、この一字に象徴する。", sources: [{ label: "海外での同性婚、日本でも「有効」 初の司法判断か 神戸家裁支部（朝日新聞）", url: "https://news.yahoo.co.jp/articles/8febeb2bf1fd469115ed2fda3392d3692f2d3d94" }, { label: "Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say — Reuters", url: "https://www.reuters.com/world/japan-court-recognises-overseas-same-sex-marriage-first-of-its-kind-ruling-2026-12-04/" }] },
+      mine: { char: "送" },
+      physical: { image: "2026-12-04.png" }
+    }
   }
 ];
