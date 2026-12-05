@@ -67,5 +67,14 @@ window.KANJI_DATA = [
       mine: { char: "送" },
       physical: { image: "2026-12-04.png" }
     }
+  },
+  {
+    date: "2026-12-05",
+    slots: {
+      world: { char: "墜", reason: "「墜」は「おちる」を意味する漢字である。この日、米軍のF-16戦闘機がホルムズ海峡付近で墜落し、パイロットはオマーン沖で米軍の無人艇に救助された。イラン側は米軍機同士の誤射だと主張し、米側は原因は不明だとした。付近ではタンカーへの攻撃も続き、海峡周辺の緊張が高まった。戦闘機が空から「墜ち」、その行方が世界の注目を集めた一日を、この一字に象徴する。", sources: [{ label: "Pakistan mine hostages, Hormuz tanker attacks: world news, December 5, 2026 — One Turn", url: "https://oneturn.news/day/2026-12-05/" }, { label: "Latest India & World News Today LIVE updates: December 5, 2026 — WION", url: "https://www.wionews.com/world/live-blog-latest-india-world-news-today-live-updates-december-5-jensen-huang-trump-f-16-mike-waltz-pakistan-balochistan-hostage-bla-iran-russia-ukraine-china-1796448761728" }] },
+      japan: { char: "尖", reason: "「尖」は「とがる」「先がとがっている」を意味する漢字である。この日、尖閣諸島周辺の接続水域にロシア海軍の艦船が航行したと防衛省が明らかにし、付近を飛行したロシア軍のヘリコプターに対して航空自衛隊の戦闘機が緊急発進した。尖閣諸島の周辺で緊張が高まった一日を、この一字に象徴する。", sources: [{ label: "Kyodo News Digest: Dec. 5", url: "https://english.kyodonews.net/articles/-/93596" }, { label: "Japan scrambles fighter jets after Russian military helicopter flight near Senkakus — The Japan Times", url: "https://www.japantimes.co.jp/latest-news/" }] },
+      mine: { char: "結" },
+      physical: { image: "2026-12-05.png" }
+    }
   }
 ];
