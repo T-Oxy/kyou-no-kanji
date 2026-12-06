@@ -76,5 +76,14 @@ window.KANJI_DATA = [
       mine: { char: "結" },
       physical: { image: "2026-12-05.png" }
     }
+  },
+  {
+    date: "2026-12-06",
+    slots: {
+      world: { char: "刑", reason: "「刑」は「罰する」「さばく」を意味する漢字である。この日、2009年に米テキサス州フォートフッドで13人を殺害した元陸軍少佐ニダル・ハサンが、米軍による65年ぶりの死刑執行として銃殺刑に処された。銃殺による米軍の死刑執行は第二次世界大戦以来初めてで、遺族や生存者ら55人が立ち会った。17年の時を経て下された「刑」が執行された一日を、この一字に象徴する。", sources: [{ label: "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years — CNN", url: "https://www.cnn.com/2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline?cid=external-feeds_iluminar_meta" }, { label: "US Army executes Fort Hood gunman Nidal Hasan by firing squad — Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad" }] },
+      japan: { char: "雨", reason: "「雨」は「あめ」を意味する漢字である。この日、九州北部では12月として記録的な大雨となり、大分県日田市では24時間で242ミリ、福岡県添田町では1時間に71.5ミリを観測し、いずれも12月の観測史上最大を更新した。佐賀県小城市では住宅への浸水被害が出て、福岡国際マラソンは1947年の前身大会創設以来、79年の歴史で初めて中止となった。師走の空から降り注いだ「雨」が、一日のすべてを塗り替えた一日を、この一字に象徴する。", sources: [{ label: "九州北部で記録的な大雨、各地で浸水被害…福岡国際マラソンが道路冠水などで初の中止 — 読売新聞", url: "https://news.infoseek.co.jp/article/yomiuri_20261206_gyt1t00082/" }, { label: "福岡・添田町で12月の観測史上最大の非常に激しい雨 — FBS福岡放送", url: "https://news.jp/i/1502150662139101581" }] },
+      mine: { char: "実" },
+      physical: { image: "2026-12-06.png" }
+    }
   }
 ];
