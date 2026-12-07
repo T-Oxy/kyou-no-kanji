@@ -85,5 +85,14 @@ window.KANJI_DATA = [
       mine: { char: "実" },
       physical: { image: "2026-12-06.png" }
     }
+  },
+  {
+    date: "2026-12-07",
+    slots: {
+      world: { char: "替", reason: "「替」は「かわる」「かえる」を意味する漢字である。この日、イスラエルの野党指導者ガディ・アイゼンコット氏が新政権を樹立したと発表した。1週間以内の信任投票を経て、通算19年に及ぶネタニヤフ首相の時代に幕が下りようとしている。10月27日の総選挙でどの陣営も過半数を得られなかった末の、過半数に届かない少数与党による緊急政権である。国の舵取りが「替わる」転換点に立った一日を、この一字に象徴する。", sources: [{ label: "Eisenkot succeeds in forming new Israeli government to succeed Netanyahu — Le Monde", url: "https://www.lemonde.fr/en/international/article/2026/12/07/eisenkot-succeeds-in-forming-new-israeli-government-to-succeed-netanyahu_6797122_4.html" }, { label: "Ex-general Eisenkot forms Israeli government. What's next? — Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next" }] },
+      japan: { char: "漏", reason: "「漏」は「もれる」を意味する漢字である。この日、西武ホールディングスは傘下の会員サイトが不正アクセスを受け、ポイントプログラム「SEIBU PRINCE CLUB」の会員約286万人分の氏名や住所などが流出したと発表した。交通系ICカード「PASMO」の識別ID約36万件も含まれ、不正利用の恐れも指摘された。同じ日、厚生労働省も臨床研究の審査に関する情報が漏えいした恐れがあると発表し、二つの「漏えい」が一日に重なった。守られるはずの情報が「漏れた」一日を、この一字に象徴する。", sources: [{ label: "西武HD、個人情報286万件漏洩 パスモが不正利用される恐れも — 朝日新聞", url: "https://www.asahi.com/articles/ASVD73RWPVD7ULFA025M.html?iref=ogimage_rek" }, { label: "西武HD、ホテル事業で個人情報漏洩 氏名や住所など約286万人分 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUC079MQ0X01C26A2000000/" }] },
+      mine: { char: "発" },
+      physical: { image: "2026-12-07.png" }
+    }
   }
 ];
