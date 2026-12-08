@@ -94,5 +94,14 @@ window.KANJI_DATA = [
       mine: { char: "発" },
       physical: { image: "2026-12-07.png" }
     }
+  },
+  {
+    date: "2026-12-08",
+    slots: {
+      world: { char: "撤", reason: "「撤」は「ひく」「しりぞく」を意味する漢字である。この日、トランプ米大統領は、政府機関が閉鎖となれば米軍をアジア・ヨーロッパ・アフリカから引き揚げ、対外援助を停止すると警告した。国防総省は閉鎖に備え、ウクライナへの軍事支援を止め、欧州から一部の部隊を撤収させる命令案を用意していると伝えられた。予算成立の期限は12月11日。駐留する米軍の「撤収」が、予算をめぐる駆け引きの材料にされた一日を、この一字に象徴する。", sources: [{ label: "Morning Briefing: Dec. 8, 2026 — Anadolu Agency", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315" }, { label: "AfD Vote Falls Short; Hormuz Tensions: world news, December 8, 2026 — One Turn", url: "https://oneturn.news/day/2026-12-08/" }] },
+      japan: { char: "流", reason: "「流」は「ながれる」「外へ流れ出る」を意味する漢字である。この日、雑貨店「3COINS」などを展開するパルグループは、公式通販サイト「PAL CLOSET」への不正アクセスにより、会員情報約960万件が外部へ流出したと発表した。氏名や住所、メールアドレスのほか、約408万件の注文情報も含まれ、退会した会員の情報も対象だった。クレジットカード情報は含まれていないという。前日には西武ホールディングスが約286万人分の個人情報の漏えいを発表したばかりで、大規模な情報の「流出」が二日続けて明らかになった一日を、この一字に象徴する。", sources: [{ label: "「3COINS」のパル、会員情報960万件漏洩　不正アクセスで - 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUF085WQ0Y6A201C2000000/" }, { label: "「3COINS」などのECサイト　会員情報約960万件が流出（2026年12月8日掲載）｜日テレNEWS NNN", url: "https://news.ntv.co.jp/category/economy/15ead16f66104fb29f76546764906e12" }] },
+      mine: { char: "見" },
+      physical: { image: "2026-12-08.png" }
+    }
   }
 ];
