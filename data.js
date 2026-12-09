@@ -103,5 +103,14 @@ window.KANJI_DATA = [
       mine: { char: "見" },
       physical: { image: "2026-12-08.png" }
     }
+  },
+  {
+    date: "2026-12-09",
+    slots: {
+      world: { char: "塔", reason: "「塔」は「高くそびえる建物」を意味する漢字である。この日未明、イエメンのフーシ派が発射した飛翔体が、サウジアラビアの首都リヤドのランドマーク、キングダム・タワーに命中し、サウジ人7人と外国人居住者6人の計13人が負傷した。99階建て・高さ約302メートル、逆アーチのスカイブリッジで知られるこの塔は、サウジの繁栄の象徴ともいえる建物で、フーシ派は事前に避難を呼びかけ「正当な標的」としていた。首都の空にそびえる「塔」が狙われ、傷ついた一日を、この一字に象徴する。", sources: [{ label: "Houthi Attack on Riyadh's Kingdom Tower Leaves 13 Injured, Sparks Regional Tensions — Gulf News", url: "https://gulfnews.com/amp/story/world%2Fgulf%2Fsaudi%2Fsaudi-arabia-houthi-attack-damages-riyadhs-kingdom-tower-13-injured-1.500776422" }, { label: "Houthi missile attack on Riyadh's Kingdom Tower in Saudi Arabia injures 13 — Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site" }] },
+      japan: { char: "障", reason: "「障」は「さまたげる」「つかえる」を意味する漢字である。この日昼すぎ、日本航空と全日本空輸が利用するスペイン・アマデウス社のシステムに不具合が生じ、羽田など国内の空港で保安検査場や搭乗口の端末が使えなくなった。職員が手作業で対応にあたったが、日本航空では国内線116便が欠航し、約1万4000人に影響が出た。システムは夕方までに復旧したが、夜の便まで欠航が続いた。原因はシステムの設定変更に伴う不具合で、サイバー攻撃ではないとされた。一つの仕組みの不具合が、空の足を広く「障」げた一日を、この一字に象徴する。", sources: [{ label: "世界で空港システム障害、サイバー攻撃は否定 JAL国内線100便超欠航 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/" }, { label: "JAL・ANAシステム障害から復旧 国内の複数空港で発生 原因は“サイバー攻撃ではない” — 日テレNEWS NNN", url: "https://news.ntv.co.jp/category/society/26edd47c82104dfab824c12a0cf06d75" }] },
+      mine: { char: "改" },
+      physical: { image: "2026-12-09.png" }
+    }
   }
 ];
