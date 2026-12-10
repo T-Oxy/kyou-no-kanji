@@ -112,5 +112,14 @@ window.KANJI_DATA = [
       mine: { char: "改" },
       physical: { image: "2026-12-09.png" }
     }
+  },
+  {
+    date: "2026-12-10",
+    slots: {
+      world: { char: "法", reason: "「法」は、決まりや規範、物事の筋道を意味する漢字である。この日、ノルウェーの首都オスロでノーベル平和賞授賞式が開かれ、国際刑事裁判所の元裁判官で元国連人権高等弁務官のナバネセム・ピレイ氏が受賞した。ピレイ氏は演説で、国際法が露骨に無視され、戦争犯罪や集団殺害が処罰されることなく横行している現状に危機感を示した。選考側は同氏を「国際法の偉大な守護者」と評価し、法の支配を紛争を非暴力的に解決する体制の基盤と位置づけた。力による現状変更が問われる世界で、「法」を守ることの重みが改めて示された一日を、この一字に象徴する。", sources: [{ label: "ピレイ氏にノーベル平和賞授与　「国際法無視」を危惧 — 山形新聞", url: "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Main&no=2026121001003169" }, { label: "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible — Reuters", url: "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/" }] },
+      japan: { char: "凍", reason: "「凍」は、水が冷えて固まり、動きが止まることを意味する漢字である。この日、中部電力は浜岡原発の耐震データ不正を巡り、原子力規制委員会の暫定評価に意見陳述をしないと回答し、不正の深刻度を最悪とする評価が確定した。同社は再稼働審査で、想定する地震の揺れを小さく見せようとデータを操作していたとされ、規制委は体制改善が認められるまで追加検査を行い、その間は再稼働審査を凍結する方針を示した。安全の土台である数字への信頼が凍りつき、再稼働への道筋も止まった一日を、この一字に象徴する。", sources: [{ label: "中部電、規制委に意見せず　浜岡原発の耐震データ不正「最悪」評価が確定 — 産経ニュース", url: "https://www.sankei.com/article/20261210-BI4J5GXH6RMABAAQLOFRWTN2FQ/" }, { label: "浜岡審査凍結へ　再稼働の「時間」あるか — 中日新聞Web", url: "https://www.chunichi.co.jp/article/1351391" }] },
+      mine: { char: "拙" },
+      physical: { image: "2026-12-10.png" }
+    }
   }
 ];
