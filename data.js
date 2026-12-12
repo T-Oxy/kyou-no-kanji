@@ -130,5 +130,14 @@ window.KANJI_DATA = [
       mine: { char: "試" },
       physical: { image: "2026-12-11.png" }
     }
+  },
+  {
+    date: "2026-12-12",
+    slots: {
+      world: { char: "休", reason: "「休」は、動きを止めて休むことを意味する漢字である。この日、トランプ米大統領は、プーチン露大統領が年末年始（12月31日〜1月2日）と正教会のクリスマス（1月6日〜8日）の二つの期間、ウクライナでの戦闘を休止することに同意したと発表した。12月24日〜26日の休止も両国で検討されているという。あわせて、ロシアとウクライナ双方から1702人ずつ、計3404人の捕虜交換の手続きが整ったことも明らかにされた。同じ頃、ウクライナ南東部ではバスへの攻撃で少なくとも25人が亡くなったと伝えられ、戦闘そのものは続いていた。年末年始にだけ訪れるはずの短い「休み」が、なお遠い和平の手前で約束された一日を、この一字に象徴する。", sources: [{ label: "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap — CNA", url: "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246" }, { label: "Russian bus strikes kill 25 in Ukraine, as holiday truce takes shape — Gulf News", url: "https://gulfnews.com/world/europe/russian-bus-strikes-kill-25-in-ukraine-as-holiday-truce-takes-shape-1.500780444" }] },
+      japan: { char: "延", reason: "「延」は、期限をのばし、先へ延ばすことを意味する漢字である。この日は臨時国会の当初の会期末だったが、会期は23日まで11日間延長された。前日の11日、飲食料品の消費税率を2年間1％に引き下げる消費税減税関連法案が参院特別委員会で反対多数により否決され、与党は14日の参院本会議で「逆転可決」を目指すことになった。衆院比例代表の定数削減法案の成立も、延長された会期に委ねられた。決着の期限が先へ「延び」、会期末のはずの日が新たな攻防の始まりとなった一日を、この一字に象徴する。", sources: [{ label: "国会、23日まで延長＝消費減税、参院委で否決 — nippon.com", url: "http://www.nippon.com/ja/articles/print/58771" }, { label: "消費税減税 参院委で否決 与党本会議で「逆転可決」狙う — FNNプライムオンライン", url: "https://www.fnn.jp/articles/-/1170169" }] },
+      mine: { char: "合" },
+      physical: { image: "2026-12-12.png" }
+    }
   }
 ];
