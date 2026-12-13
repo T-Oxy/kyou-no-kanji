@@ -139,5 +139,14 @@ window.KANJI_DATA = [
       mine: { char: "合" },
       physical: { image: "2026-12-12.png" }
     }
+  },
+  {
+    date: "2026-12-13",
+    slots: {
+      world: { char: "爆", reason: "「爆」は、火薬などが急激に破裂し、大きな音と衝撃を放つことを意味する漢字である。セルビアの首都ベオグラード近郊バリッチにある防衛産業工場で前日未明に連続爆発が起き、この日、死者は13人に増え、負傷者は1772人に上ったと伝えられた。セルビアではこの日から3日間の服喪が始まり、組織犯罪担当の検察が警察や軍などとともに原因を調べている。住宅をなぎ倒した「爆」の衝撃が、哀悼の一日へと続いたことを、この一字に象徴する。", sources: [{ label: "‘As if an atomic bomb had hit’: Serbian explosives factory blasts — CNN", url: "https://www.cnn.com/2026/12/12/europe/serbia-explosives-factory-intl?cid=external-feeds_iluminar_meta" }, { label: "Serbia mourns 11 killed in explosives factory blasts — Kuwait Times", url: "https://kuwaittimes.com/article/55444/world/serbia-mourns-11-killed-in-explosives-factory-blasts/amp/" }] },
+      japan: { char: "停", reason: "「停」は、動きを止める、とどまることを意味する漢字である。この日、全日本空輸は一部システムで不正アクセスの試みを検知したとして、約4700万人の会員を抱えるANAマイレージクラブの会員向けサービスを予防的に一時停止していると発表した。特典航空券の予約やマイルの積算などに影響が出たほか、ANAカーゴも国内の全空港で貨物の受け付けを停止し、宅配便の遅れも見込まれた。現時点で情報漏えいは確認されていないという。空の便そのものは飛び続けながら、その周りの仕組みが「停」まった一日を、この一字に象徴する。", sources: [{ label: "ANAマイレージクラブサービスが停止　不正アクセス検知で予防措置　会員4700万人 — 産経ニュース", url: "https://www.sankei.com/article/20261213-ECMTMTMA4NOPVOTVV7X45KE4XE/?obOrigUrl=true" }, { label: "ANA、不正アクセス試み検知で一部サービス停止　情報漏洩の有無調査 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUC1302U0T11C26A2000000/" }] },
+      mine: { char: "転" },
+      physical: { image: "2026-12-13.png" }
+    }
   }
 ];
