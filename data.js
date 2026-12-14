@@ -148,5 +148,14 @@ window.KANJI_DATA = [
       mine: { char: "転" },
       physical: { image: "2026-12-13.png" }
     }
+  },
+  {
+    date: "2026-12-14",
+    slots: {
+      world: { char: "震", reason: "「震」は、大地がふるえ、ゆれることを意味する漢字である。この日未明、中国北西部の甘粛省白銀市会寧県でマグニチュード5.8（中国側発表）の地震が発生し、震源の深さは約10キロと浅かった。甘粛省で59人、隣接する寧夏回族自治区で2人の計61人が亡くなり、負傷者は121人に上った。甘粛省では6300棟を超える住宅が損壊・倒壊し、雪の残る寒さのなかで救助活動が続いた。規模だけでは測れない揺れが、農村の暮らしを大きく崩した一日を、この一字に象徴する。", sources: [{ label: "Earthquake in northwest China kills at least 61 people — Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss" }, { label: "Magnitude 5.8 quake in northwest China kills at least 61 — NHK WORLD-JAPAN", url: "https://www3.nhk.or.jp/nhkworld/news/20261214de91386/" }] },
+      japan: { char: "逆", reason: "「逆」は、流れにさからい、反対向きになることを意味する漢字である。この日、飲食料品の消費税率を2027年4月から2年間、8％から1％に引き下げる消費税減税関連法が参院本会議で賛成126票、反対117票で可決、成立した。法案は11日の参院特別委員会で否決されており、委員会で否決された政府提出法案が本会議で可決される「逆転可決」は1979年以来47年ぶりとなった。1989年の消費税導入後、税率の引き下げも初めてである。否決から一転して成立へ「逆」転した一日を、この一字に象徴する。", sources: [{ label: "消費税減税法が成立、2年限定で食品1%に — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUA141E60U6A211C2000000/" }, { label: "消費税減税法が成立＝初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」 — nippon.com", url: "https://www.nippon.com/ja/articles/-/58876" }] },
+      mine: { char: "縮" },
+      physical: { image: null }
+    }
   }
 ];
