@@ -155,7 +155,16 @@ window.KANJI_DATA = [
       world: { char: "震", reason: "「震」は、大地がふるえ、ゆれることを意味する漢字である。この日未明、中国北西部の甘粛省白銀市会寧県でマグニチュード5.8（中国側発表）の地震が発生し、震源の深さは約10キロと浅かった。甘粛省で59人、隣接する寧夏回族自治区で2人の計61人が亡くなり、負傷者は121人に上った。甘粛省では6300棟を超える住宅が損壊・倒壊し、雪の残る寒さのなかで救助活動が続いた。規模だけでは測れない揺れが、農村の暮らしを大きく崩した一日を、この一字に象徴する。", sources: [{ label: "Earthquake in northwest China kills at least 61 people — Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss" }, { label: "Magnitude 5.8 quake in northwest China kills at least 61 — NHK WORLD-JAPAN", url: "https://www3.nhk.or.jp/nhkworld/news/20261214de91386/" }] },
       japan: { char: "逆", reason: "「逆」は、流れにさからい、反対向きになることを意味する漢字である。この日、飲食料品の消費税率を2027年4月から2年間、8％から1％に引き下げる消費税減税関連法が参院本会議で賛成126票、反対117票で可決、成立した。法案は11日の参院特別委員会で否決されており、委員会で否決された政府提出法案が本会議で可決される「逆転可決」は1979年以来47年ぶりとなった。1989年の消費税導入後、税率の引き下げも初めてである。否決から一転して成立へ「逆」転した一日を、この一字に象徴する。", sources: [{ label: "消費税減税法が成立、2年限定で食品1%に — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUA141E60U6A211C2000000/" }, { label: "消費税減税法が成立＝初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」 — nippon.com", url: "https://www.nippon.com/ja/articles/-/58876" }] },
       mine: { char: "縮" },
-      physical: { image: null }
+      physical: { image: "2026-12-14.png" }
+    }
+  },
+  {
+    date: "2026-12-15",
+    slots: {
+      world: { char: "分", reason: "「分」は、わけること、分かれることを意味する漢字である。米フロリダ州で開かれているG20首脳会議では、ビデオ参加したロシアのプーチン大統領がウクライナへの侵攻を否定し、欧州の首脳らが戦争を終わらせる責任はプーチン氏にあると反発した。ウクライナのゼレンスキー大統領は招かれず、貿易や人工知能の規制をめぐっても首脳間の隔たりが目立った。一方、トランプ米大統領はクリスマス期間の停戦追加やインド、ベトナムとの貿易合意を発表した。同じ会議に集いながら立場が「分」かれた一日を、この一字に象徴する。", sources: [{ label: "Western leaders denounce Putin over Ukraine at Trump's G20 — BusinessWorld Online", url: "https://bworldonline.com/world/2026/12/15/801076/western-leaders-denounce-putin-over-ukraine-at-trumps-g20/" }, { label: "G20 updates: Russia-Ukraine war dominates first day; US, India sign deal — Al Jazeera", url: "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5245062" }] },
+      japan: { char: "核", reason: "「核」は、物事の中心にあるもの、また原子核を意味する漢字である。この日、自民党と日本維新の会は安全保障関連3文書の改定に向けた実務者協議を開いたが、非核三原則の「堅持」を明記した政府案と、原子力潜水艦の導入をめぐる記述で折り合わなかった。政府は原潜の導入について検討し、速やかに結論を得るとする修正案を示し、維新側は「持ち込ませず」の見直しに関する現実的検討や導入期限の明示を求めた。政府が目指す18日の閣議決定がずれ込む可能性も出てきた。戦後日本の歩みを支えた「核」をめぐる原則と、新たな動力としての核が、同じ協議の卓で問われた一日を、この一字に象徴する。", sources: [{ label: "非核三原則「堅持」に維新異論＝与党、原潜導入でも温度差 — nippon.com", url: "https://www.nippon.com/ja/articles/-/58975" }, { label: "政府、与党に原潜巡り修正案提示　安保3文書「導入速やかに結論」 — 山陽新聞デジタル", url: "https://www.sanyonews.jp/article/2038572" }] },
+      mine: { char: "任" },
+      physical: { image: "2026-12-15.png" }
     }
   }
 ];
