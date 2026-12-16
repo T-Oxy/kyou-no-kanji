@@ -166,5 +166,14 @@ window.KANJI_DATA = [
       mine: { char: "任" },
       physical: { image: "2026-12-15.png" }
     }
+  },
+  {
+    date: "2026-12-16",
+    slots: {
+      world: { char: "帰", reason: "「帰」は、もとの場所へ戻ること、家へ帰ることを意味する漢字である。ロシアとウクライナは前日、ベラルーシとウクライナの国境地帯で500人ずつの捕虜交換を実施し、この日も交換が続いた。米国のウィットコフ特使とクシュナー氏がベラルーシに到着して立ち会い、双方1702人ずつ、計3404人の交換は、2022年2月の侵攻開始以降で最大規模となる見通しである。解放されたウクライナ兵のなかには、侵攻直後から拘束されていた人もいた。一方、首都キーウへのミサイル攻撃では少なくとも7人が亡くなったと伝えられた。戦争が続くなかで、長く離れていた人々が家族のもとへ「帰る」一日を、この一字に象徴する。", sources: [{ label: "Witkoff and Kushner arrive in Belarus amid major prisoner swap between Russia and Ukraine — CNN", url: "https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl?cid=external-feeds_iluminar_meta" }, { label: "ロシアとウクライナが捕虜交換 ベラルーシ国境で各500人、継続なら過去最大規模に — 産経ニュース", url: "https://www.sankei.com/article/20261216-WIKXCDFZ35ON5A3SV4JTHJG2UQ/" }] },
+      japan: { char: "希", reason: "「希」は、まれであること、また望むことを意味する漢字である。この日、高市早苗首相は、南鳥島沖の海底にあるレアアース（希土類）について、2031年から商用利用が可能な形での生産開始を目指すと表明した。商用生産の開始時期が明示されたのは初めてで、政府は2027年度からの5年間で3000億円規模を投じ、レアアースを含む泥の採取に使う専用船の導入や港湾施設の整備を進める方向で調整している。首相は「重要鉱物の安定確保に向けて大きな一歩を踏み出した」と強調した。遠い海の底に眠る「希」少な資源を、自らの手で掘り起こそうとする一日を、この一字に象徴する。", sources: [{ label: "南鳥島のレアアース開発、31年から商用利用可能な生産開始目指す＝高市首相 — ロイター", url: "https://www.reuters.com/jp/markets/commodities/UURAFG6JBJPFLM7V56U5JZO43A-2026-12-16/" }, { label: "首相、31年に商用生産目標 南鳥島沖レアアース — 産経ニュース", url: "https://www.sankei.com/article/20261216-EAEWKOFYIFKM5C4D7ZPF4SIFIA/" }] },
+      mine: { char: "寄" },
+      physical: { image: "2026-12-16.png" }
+    }
   }
 ];
