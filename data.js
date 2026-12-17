@@ -175,5 +175,14 @@ window.KANJI_DATA = [
       mine: { char: "寄" },
       physical: { image: "2026-12-16.png" }
     }
+  },
+  {
+    date: "2026-12-17",
+    slots: {
+      world: { char: "拒", reason: "「拒」は、受け入れずに退けることを意味する漢字である。この日、トランプ米大統領は、エプスタイン元被告をめぐる司法省の記録の追加公開を迫る法案「エプスタイン・ファイル透明性法2」に拒否権を行使した。法案は下院で419対4、上院では全会一致で可決されており、署名がなくても成立する期限の直前だった。大統領は法案を違憲だとし、被害者や証人の保護を理由に挙げた。議会は両院で3分の2以上の賛成による再可決を目指す構えで、閉ざされてきた記録を開くかどうかをめぐる攻防はなお続く。ほぼ全会一致の意思が、一つの「拒」によって押し戻された一日を、この一字に象徴する。", sources: [{ label: "Trump vetoes new Epstein files bill, setting up override vote Thursday — CNN", url: "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump?cid=external-feeds_iluminar_meta" }, { label: "Trump vetoes new Bill requiring release of Epstein files — CNA", url: "https://www.channelnewsasia.com/world/donald-trump-veto-jeffrey-epstein-files-release-bill-6722316" }] },
+      japan: { char: "承", reason: "「承」は、引き受けること、相手の意を受け入れて了承することを意味する漢字である。この日、自民党と日本維新の会は実務者協議で、安全保障関連3文書の改定に向けた政府案を了承した。非核三原則は「堅持する」と記し、「持ち込ませず」の例外明記は見送られた。一方、原子力潜水艦の導入については、2027年度をめどに結論を得ると期限が明示された。政府は18日に3文書を閣議決定する方針である。主張の隔たりを歩み寄りで埋め、互いに案を「承」けた一日を、この一字に象徴する。", sources: [{ label: "核の持ち込み例外明記見送り、安保3文書　原潜導入「27年度に結論」 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUA088QU0Y6A201C2000000/" }, { label: "原潜可否は9年度めど結論　「米国の拡大抑止不可欠」記述　安保3文書、18日閣議決定 — 産経ニュース", url: "https://www.sankei.com/article/20261217-4LCZMPNURVIAJHDPCEV6MTUKNU/?outputType=asynd-theme_defence-and-security" }] },
+      mine: { char: "交" },
+      physical: { image: "2026-12-17.png" }
+    }
   }
 ];
