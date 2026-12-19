@@ -191,7 +191,7 @@ window.KANJI_DATA = [
       world: { char: "覆", reason: "「覆」は、ひっくり返すこと、覆すことを意味する漢字である。前日にトランプ米大統領が拒否権を行使した、エプスタイン元被告をめぐる司法省の記録の追加公開を迫る法案「エプスタイン・ファイル透明性法2」について、この日、米議会は下院415対5、上院98対1で拒否権を覆す再可決を行い、法案は成立した。大統領の所属政党が多数を占める議会による再可決は、トランプ氏の2期目で初めてである。被害者や州司法長官、議員が、公開されなかった記録の開示を裁判所に求められる仕組みが、署名なしに法律となった。一つの拒否が、ほぼ全会一致の意思によって「覆」された一日を、この一字に象徴する。", sources: [{ label: "Congress votes to override Trump veto of Epstein files bill in major act of defiance — CNN", url: "https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill?cid=external-feeds_iluminar_meta" }, { label: "US Congress overrides Trump's Epstein files veto in 98-1 Senate vote — CNBC TV18", url: "https://www.cnbctv18.com/world/us-congress-overrides-trumps-epstein-files-veto-in-98-1-senate-vote-20056794.htm" }] },
       japan: { char: "決", reason: "「決」は、決めること、物事に決着をつけることを意味する漢字である。この日、政府は新たな国家安全保障戦略など安保関連3文書を閣議決定した。非核三原則は政策上の方針として堅持するとし、原子力潜水艦の導入については2027年度中をめどに結論を得ると明記した。2027年度から5年間の防衛費総額は約66兆3000億円と、現行計画の約1.5倍になる。一方、日本銀行は金融政策決定会合で政策金利を1.25％程度から1.5％程度へ引き上げることを7対2で決めた。年間3回の利上げは1989年以来37年ぶりで、1.5％は1995年以来約31年ぶりの高水準である。国の守り方とお金の値段、二つの大きな「決」が同じ日に下された一日を、この一字に象徴する。", sources: [{ label: "政府、改定安保3文書を決定　新しい戦い方へ、防衛力を変革　原潜導入「9年度中結論」 — 産経ニュース", url: "https://www.sankei.com/article/20261218-G2PQVSQDA5NARM5S7CGJX4DOSA/?outputType=asynd-theme_defence-and-security" }, { label: "安保3文書を閣議決定、総合的な抑止力・対処力を強化　原潜27年度めど結論 — ロイター", url: "https://www.reuters.com/jp/world/japan/O5QUPZJEPJJ5ZHC2NLOPIH2XF4-2026-12-18/" }, { label: "日銀、１．５％に利上げ＝物価上振れ注視、「為替は重要要因」―３７年ぶり年３回・決定会合 — nippon.com", url: "https://www.nippon.com/ja/articles/-/59162" }] },
       mine: { char: "分" },
-      physical: { image: null }
+      physical: { image: "2026-12-18.png" }
     }
   }
 ];
