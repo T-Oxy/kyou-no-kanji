@@ -193,5 +193,14 @@ window.KANJI_DATA = [
       mine: { char: "分" },
       physical: { image: "2026-12-18.png" }
     }
+  },
+  {
+    date: "2026-12-19",
+    slots: {
+      world: { char: "協", reason: "「協」は、力を合わせること、協力することを意味する漢字である。この日、中国・上海で世界人工知能協力機構（WAICO）の理事会全体会議が開かれ、理事会の手続き規則など内部の規則が採択され、初代事務総長が任命されて、機構は実質的な運用の段階に入った。出席した中国の王毅外相は、WAICOが人工知能の分野で設立された初の政府間国際機関だとし、無秩序なAI開発や競争への警戒と、国際的な安全策の強化を呼びかけた。上海を拠点とするこの機構は今年7月に創設メンバー38か国で設立されたと伝えられている。AIをめぐる技術覇権の競争が激しくなるなか、そのルールを国同士の「協」力で作ろうとする動きが本格的に動き始めた一日を、この一字に象徴する。", sources: [{ label: "World AI Cooperation Organization enters new phase of substantive operation — Xinhua", url: "https://english.news.cn/20261219/8c2cd948f2f4474781e727424aa20aea/c.html" }, { label: "China's Wang Yi seeks global safeguards against unchecked AI development — Business Standard", url: "https://www.business-standard.com/world-news/china-s-wang-yi-seeks-global-safeguards-against-unchecked-ai-development-126121900615_1.html" }] },
+      japan: { char: "備", reason: "「備」は、あらかじめ用意すること、備えることを意味する漢字である。前日18日午後9時55分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で最大震度5強を観測した。津波による被害の心配はなかったが、気象庁と防災庁はこの日午前0時15分、北海道から千葉県にかけての7道県182市町村を対象に「北海道・三陸沖後発地震注意情報」を発表した。今後1週間、25日午後10時まで、より大きな地震への警戒を呼びかけるもので、発表は2025年12月、2026年4月に続いて3度目である。一律の事前避難は求めず、家具の固定や非常持ち出し品の確認など日頃の備えの再確認と、社会経済活動の継続が呼びかけられた。日常を止めずに、来るかもしれない揺れに「備」える一日を、この一字に象徴する。", sources: [{ label: "北海道震度5強で後発地震注意情報、備えの再確認と「社会活動継続を」 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUD190A20Z11C26A2000000/" }, { label: "「北海道・三陸沖後発地震注意情報」最新情報まとめ(2026年12月19日) — 日本気象協会 tenki.jp", url: "https://tenki.jp/feature/bousai/2026/12/19/211.html" }] },
+      mine: { char: "遊" },
+      physical: { image: "2026-12-19.png" }
+    }
   }
 ];
