@@ -202,5 +202,14 @@ window.KANJI_DATA = [
       mine: { char: "遊" },
       physical: { image: "2026-12-19.png" }
     }
+  },
+  {
+    date: "2026-12-20",
+    slots: {
+      world: { char: "絶", reason: "「絶」は、つながっていたものが途絶えることを意味する漢字である。この日未明、米上院は約1兆ドル規模の国防権限法案の審議入りを56対42で退け、必要な60票に届かなかった。国防権限法は1961年以来65年連続で成立してきた、議会で最も確実に通る法案の一つとされてきた。民主党側はイランへの攻撃的軍事行動への制限を求めて反対し、上院はそのまま年内の会期を終えた。第二次世界大戦後ほぼ途切れなく続いてきた慣行が、初めて「絶」えた一日を、この一字に象徴する。", sources: [{ label: "Defense bill fails to advance despite a six-decade streak of passage in Congress — AP", url: "https://www.csi.com/news/world/story/0001/20261220/a05558a7b161da1850f05771858df0cc" }, { label: "In last-minute sprint before the holidays, Senate approves flurry of major bills — USA TODAY", url: "https://www.usatoday.com/story/news/politics/2026/12/20/senate-final-sprint-college-sports-health-care/93315634007/" }] },
+      japan: { char: "笑", reason: "「笑」は、声を立てて笑うこと、笑いを意味する漢字である。この日、漫才日本一を決める「M-1グランプリ2026」の決勝が東京・六本木のテレビ朝日で行われた。史上最多1万2663組がエントリーし、敗者復活戦を勝ち上がったちゃんぴおんずを加えた10組が競った。最終決戦では豪快キャプテンが審査員9人から6票を集め、3票の真空ジェシカを振り切って22代目王者に輝いた。師走の夜、全国の茶の間が同じ漫才に「笑」った一日を、この一字に象徴する。", sources: [{ label: "【大会結果】「M-1グランプリ2026」22代目王者に輝いたのは豪快キャプテン！ — サンスポ", url: "https://www.sanspo.com/article/20261219-GTDBQCHCENBM3DOV7VXLDZEMYU/" }, { label: "2026速報　M-1の歴代王者一覧と過去の優勝者・決勝結果 — 朝日新聞", url: "https://www.asahi.com/articles/ASVDK0Q0CVDKULLI008M.html?iref=ogimage_rek" }] },
+      mine: { char: "観" },
+      physical: { image: "2026-12-20.png" }
+    }
   }
 ];
