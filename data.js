@@ -212,4 +212,14 @@ window.KANJI_DATA = [
       physical: { image: "2026-12-20.png" }
     }
   }
+  ,
+  {
+    date: "2026-12-21",
+    slots: {
+      world: { char: "断", reason: "「断」は、つながっていたものを断ち切ることを意味する漢字である。前日20日、ウクライナ軍はロシア本土と占領下のクリミア半島を結ぶクリミア橋（ケルチ橋）の鉄道部分を20回以上攻撃し、アーチや支柱、線路を損傷させたと発表した。道路部分は11月の攻撃で既に崩落しており、残っていた鉄道の通行もこの日まで止まったままとなった。ロシア側は200機を超えるドローンとミサイルによる攻撃だったとし、点検と復旧が終わるまで列車の運行を停止し、旅客はフェリーで運ぶとした。24日から26日のクリスマス停戦を控えるなか、半島と本土を結ぶ最後の固定した連絡路が「断」たれた一日を、この一字に象徴する。", sources: [{ label: "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says — Reuters", url: "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/" }, { label: "Ukraine Targets Crimea Bridge in Latest Drone and Missile Assault — Gulf News", url: "https://gulfnews.com/world/europe/ukraine-stages-new-attack-on-crimea-bridge-1.500790424" }] },
+      japan: { char: "解", reason: "「解」は、結ばれていたものを解くこと、解かれることを意味する漢字である。この日午前9時、福島県双葉町の三字と羽鳥の2地区、計約113ヘクタールについて、東京電力福島第1原発事故に伴う避難指示が解除された。帰還を希望する住民の生活圏を国が除染する「特定帰還居住区域」での解除は初めてで、対象地区に住めるようになるのは事故から約15年9カ月ぶりである。2地区には51世帯146人が住民登録しているが、解除当日に帰還する住民はおらず、町面積の8割超では今も避難指示が続く。長い年月を経て一部の土地が「解」かれ、なお多くの土地が残された一日を、この一字に象徴する。", sources: [{ label: "帰還居住区域で初の避難解除　福島・双葉町、15年9カ月ぶり居住可能 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUF2110X0R21C26A2000000/" }, { label: "「特定帰還居住区域」で初の避難指示解除　福島・双葉町の一部 — FNNプライムオンライン", url: "https://www.fnn.jp/articles/-/1175622" }] },
+      mine: { char: "画" },
+      physical: { image: null }
+    }
+  }
 ];
