@@ -222,4 +222,14 @@ window.KANJI_DATA = [
       physical: { image: null }
     }
   }
+  ,
+  {
+    date: "2026-12-22",
+    slots: {
+      world: { char: "支", reason: "「支」は、支えること、つっかえて倒れないようにすることを意味する漢字である。この日、欧州委員会はウクライナ支援融資の下で、約98億2000万ユーロをウクライナへ支払った。内訳は防衛分野の第10回で最後の分割払い83億7000万ユーロと、2026年のマクロ金融支援の第3回で最後の分割払い14億5000万ユーロである。これにより、2026年に予定されていた450億ユーロのほぼ全額、447億ユーロ超が支払われた。防衛分はドローンや弾薬、防空・ミサイル防衛に充てられるとされた。戦争が続くなか、欧州が資金の面からウクライナを「支」え続ける姿勢を、年の最後の大きな支払いで示した一日を、この一字に象徴する。", sources: [{ label: "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan — European Commission", url: "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en" }, { label: "EU transfers nearly €10 billion to Ukraine — Reuters", url: "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/" }] },
+      japan: { char: "漏", reason: "「漏」は、中のものが外へもれることを意味する漢字である。この日、古川俊治デジタル相は記者会見で、行政手続きサイト「マイナポータル」に関連するシステムが19日に不正アクセスを受け、自治体への電子申請や法人設立等ワンストップサービスなどを停止していると明らかにした。個人情報流出の有無や影響範囲は調査中で、復旧のめどは立っていない。同じ日、ココスジャパンは「ココスのテイクアウト」に関連する保管ファイルが不正アクセスを受け、計114万9405件の個人情報が閲覧された可能性が高いと発表した。行政の窓口でも身近な飲食店でも、預けた情報が外へ「漏」れる不安が重なった一日を、この一字に象徴する。", sources: [{ label: "マイナポータル、不正アクセスで一部停止　転居や法人設立手続きに影響 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUA222XP0S6A221C2000000/" }, { label: "「マイナポータル」一部機能を停止…申請などできない状態　不正アクセス受け　デジタル庁 — 日テレNEWS NNN", url: "https://news.ntv.co.jp/category/society/0956ea0ec85a49abab3b78c31790467f" }, { label: "ココスのテイクアウトで114万件超の個人情報閲覧か　6万件超はカード番号の一部も — ビジネス＋IT（Yahoo!ニュース）", url: "https://news.yahoo.co.jp/articles/9e7d902b058046e4369c5f47620178312ebaf1fa" }] },
+      mine: { char: "応" },
+      physical: { image: null }
+    }
+  }
 ];
