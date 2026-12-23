@@ -231,5 +231,14 @@ window.KANJI_DATA = [
       mine: { char: "応" },
       physical: { image: null }
     }
+  },
+  {
+    date: "2026-12-23",
+    slots: {
+      world: { char: "回", reason: "「回」は、まわること、もとの場所へ戻ることを意味する漢字である。日本時間この日未明、米スペースXの大型宇宙船スターシップの上段が、米テキサス州の発射拠点スターベースへ帰還し、発射塔の機械アームに捕捉された。前日に下段のブースターも同じ塔で回収されており、軌道へ到達したロケットの両段を一つの飛行で回収したのは史上初めてである。16回目の飛行試験では24基の衛星も軌道に投入され、船体とブースターはいずれも再飛行できる状態だとされた。使い捨てが当たり前だった宇宙への乗り物が、発射台へ「回」ってくる一日を、この一字に象徴する。", sources: [{ label: "SpaceX achieves first full recovery of Starship launch system in single flight — Xinhua", url: "https://english.news.cn/20261223/4e5d1d5069894c37978422110b7c9574/c.html" }, { label: "SpaceX recovered Starship and its booster together for the first time — TechCrunch", url: "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/" }] },
+      japan: { char: "削", reason: "「削」は、けずって減らすことを意味する漢字である。この日、衆議院の比例代表の定数を31削減することを柱とする改正公職選挙法が、参議院本会議で可決、成立した。衆院の総定数は465から434へ、比例代表は176から145へ減り、削減幅は戦後最大となる。小選挙区の定数は変えず、早ければ来年夏に施行され、それ以降の衆院選から適用される見通しである。多様な民意を拾いにくくなるという懸念も残るなか、国会の形そのものが「削」られた一日を、この一字に象徴する。", sources: [{ label: "戦後最大の衆院定数削減へ　「比例31減」法成立 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUA22AFW0S6A221C2000000/" }, { label: "衆院定数31減法が成立＝来年夏以降適用へ — nippon.com", url: "https://www.nippon.com/ja/articles/-/59421" }] },
+      mine: { char: "甘" },
+      physical: { image: null }
+    }
   }
 ];
