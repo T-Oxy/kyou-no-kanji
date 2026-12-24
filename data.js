@@ -219,7 +219,7 @@ window.KANJI_DATA = [
       world: { char: "断", reason: "「断」は、つながっていたものを断ち切ることを意味する漢字である。前日20日、ウクライナ軍はロシア本土と占領下のクリミア半島を結ぶクリミア橋（ケルチ橋）の鉄道部分を20回以上攻撃し、アーチや支柱、線路を損傷させたと発表した。道路部分は11月の攻撃で既に崩落しており、残っていた鉄道の通行もこの日まで止まったままとなった。ロシア側は200機を超えるドローンとミサイルによる攻撃だったとし、点検と復旧が終わるまで列車の運行を停止し、旅客はフェリーで運ぶとした。24日から26日のクリスマス停戦を控えるなか、半島と本土を結ぶ最後の固定した連絡路が「断」たれた一日を、この一字に象徴する。", sources: [{ label: "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says — Reuters", url: "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/" }, { label: "Ukraine Targets Crimea Bridge in Latest Drone and Missile Assault — Gulf News", url: "https://gulfnews.com/world/europe/ukraine-stages-new-attack-on-crimea-bridge-1.500790424" }] },
       japan: { char: "解", reason: "「解」は、結ばれていたものを解くこと、解かれることを意味する漢字である。この日午前9時、福島県双葉町の三字と羽鳥の2地区、計約113ヘクタールについて、東京電力福島第1原発事故に伴う避難指示が解除された。帰還を希望する住民の生活圏を国が除染する「特定帰還居住区域」での解除は初めてで、対象地区に住めるようになるのは事故から約15年9カ月ぶりである。2地区には51世帯146人が住民登録しているが、解除当日に帰還する住民はおらず、町面積の8割超では今も避難指示が続く。長い年月を経て一部の土地が「解」かれ、なお多くの土地が残された一日を、この一字に象徴する。", sources: [{ label: "帰還居住区域で初の避難解除　福島・双葉町、15年9カ月ぶり居住可能 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUF2110X0R21C26A2000000/" }, { label: "「特定帰還居住区域」で初の避難指示解除　福島・双葉町の一部 — FNNプライムオンライン", url: "https://www.fnn.jp/articles/-/1175622" }] },
       mine: { char: "画" },
-      physical: { image: null }
+      physical: { image: "2026-12-21.png" }
     }
   }
   ,
@@ -229,7 +229,7 @@ window.KANJI_DATA = [
       world: { char: "支", reason: "「支」は、支えること、つっかえて倒れないようにすることを意味する漢字である。この日、欧州委員会はウクライナ支援融資の下で、約98億2000万ユーロをウクライナへ支払った。内訳は防衛分野の第10回で最後の分割払い83億7000万ユーロと、2026年のマクロ金融支援の第3回で最後の分割払い14億5000万ユーロである。これにより、2026年に予定されていた450億ユーロのほぼ全額、447億ユーロ超が支払われた。防衛分はドローンや弾薬、防空・ミサイル防衛に充てられるとされた。戦争が続くなか、欧州が資金の面からウクライナを「支」え続ける姿勢を、年の最後の大きな支払いで示した一日を、この一字に象徴する。", sources: [{ label: "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan — European Commission", url: "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en" }, { label: "EU transfers nearly €10 billion to Ukraine — Reuters", url: "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/" }] },
       japan: { char: "漏", reason: "「漏」は、中のものが外へもれることを意味する漢字である。この日、古川俊治デジタル相は記者会見で、行政手続きサイト「マイナポータル」に関連するシステムが19日に不正アクセスを受け、自治体への電子申請や法人設立等ワンストップサービスなどを停止していると明らかにした。個人情報流出の有無や影響範囲は調査中で、復旧のめどは立っていない。同じ日、ココスジャパンは「ココスのテイクアウト」に関連する保管ファイルが不正アクセスを受け、計114万9405件の個人情報が閲覧された可能性が高いと発表した。行政の窓口でも身近な飲食店でも、預けた情報が外へ「漏」れる不安が重なった一日を、この一字に象徴する。", sources: [{ label: "マイナポータル、不正アクセスで一部停止　転居や法人設立手続きに影響 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUA222XP0S6A221C2000000/" }, { label: "「マイナポータル」一部機能を停止…申請などできない状態　不正アクセス受け　デジタル庁 — 日テレNEWS NNN", url: "https://news.ntv.co.jp/category/society/0956ea0ec85a49abab3b78c31790467f" }, { label: "ココスのテイクアウトで114万件超の個人情報閲覧か　6万件超はカード番号の一部も — ビジネス＋IT（Yahoo!ニュース）", url: "https://news.yahoo.co.jp/articles/9e7d902b058046e4369c5f47620178312ebaf1fa" }] },
       mine: { char: "応" },
-      physical: { image: null }
+      physical: { image: "2026-12-22.png" }
     }
   },
   {
@@ -238,7 +238,7 @@ window.KANJI_DATA = [
       world: { char: "回", reason: "「回」は、まわること、もとの場所へ戻ることを意味する漢字である。日本時間この日未明、米スペースXの大型宇宙船スターシップの上段が、米テキサス州の発射拠点スターベースへ帰還し、発射塔の機械アームに捕捉された。前日に下段のブースターも同じ塔で回収されており、軌道へ到達したロケットの両段を一つの飛行で回収したのは史上初めてである。16回目の飛行試験では24基の衛星も軌道に投入され、船体とブースターはいずれも再飛行できる状態だとされた。使い捨てが当たり前だった宇宙への乗り物が、発射台へ「回」ってくる一日を、この一字に象徴する。", sources: [{ label: "SpaceX achieves first full recovery of Starship launch system in single flight — Xinhua", url: "https://english.news.cn/20261223/4e5d1d5069894c37978422110b7c9574/c.html" }, { label: "SpaceX recovered Starship and its booster together for the first time — TechCrunch", url: "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/" }] },
       japan: { char: "削", reason: "「削」は、けずって減らすことを意味する漢字である。この日、衆議院の比例代表の定数を31削減することを柱とする改正公職選挙法が、参議院本会議で可決、成立した。衆院の総定数は465から434へ、比例代表は176から145へ減り、削減幅は戦後最大となる。小選挙区の定数は変えず、早ければ来年夏に施行され、それ以降の衆院選から適用される見通しである。多様な民意を拾いにくくなるという懸念も残るなか、国会の形そのものが「削」られた一日を、この一字に象徴する。", sources: [{ label: "戦後最大の衆院定数削減へ　「比例31減」法成立 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUA22AFW0S6A221C2000000/" }, { label: "衆院定数31減法が成立＝来年夏以降適用へ — nippon.com", url: "https://www.nippon.com/ja/articles/-/59421" }] },
       mine: { char: "甘" },
-      physical: { image: null }
+      physical: { image: "2026-12-23.png" }
     }
   }
   ,
@@ -248,7 +248,7 @@ window.KANJI_DATA = [
       world: { char: "延", reason: "「延」は、期限をのばし、先へ延ばすことを意味する漢字である。米国と中国は、関税に上限を設けた釜山での貿易合意を6か月延長し、2027年7月10日までとすることで合意した。一方、ロシアとウクライナのクリスマス停戦はこの日発効し、米国による監視の仕組みも始まったと伝えられた。ウクライナ側は、年末年始や正教会のクリスマスを含む休戦期間を越えて停戦を延ばす用意があると表明している。貿易の衝突も戦場の砲火も、解決ではなく期限の先送りによって束の間の静けさを得た。対立の終わりではなく、その「延」長が世界の中心にあった一日を、この一字に象徴する。", sources: [{ label: "US and China agree on 6-month extension of Busan trade pact — Reuters", url: "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/" }, { label: "US to monitor Christmas ceasefire in Ukraine, Kyiv says — Reuters", url: "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/" }, { label: "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios — Reuters", url: "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/" }] },
       japan: { char: "情", reason: "「情」は、物事のありさまや知らせ、人の心の動きを意味する漢字である。この日、中央教育審議会は次期学習指導要領の改定を文部科学相に答申した。生成AIの発展を踏まえ、小学校3年生以降の総合的な探究の時間に「情報の領域」を新設し、中学校には新教科「情報・技術科」を置いて、高校の情報科も内容を大幅に増やす。情報の真偽を見分けるメディアリテラシーの育成や生成AIの活用も、指導要領に初めて明記するよう求めた。次期指導要領は小学校で2030年度、中学校で2031年度から全面実施される見通しである。あふれる「情」報とどう向き合うかを、学校で学ぶ中心に据え直した一日を、この一字に象徴する。", sources: [{ label: "次期学習指導要領、中教審が改定を答申　情報教育を大幅拡充　柔軟な授業編成も可能に — 産経ニュース", url: "https://www.sankei.com/article/20261224-RURHSARUMJNFVMYIIUPUWOQKMY/?outputType=asynd" }, { label: "「情報教育」「多様な子どもへの対応」拡充　学習指導要領改訂を答申 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUD166R80W6A211C2000000/" }, { label: "30年度以降の学校の教育内容、大枠固まる　指導要領にAIなど明記 — 朝日新聞", url: "https://www.asahi.com/articles/ASVDR1W2NVDRUTIL00TM.html?iref=ogimage_rek" }] },
       mine: { char: "待" },
-      physical: { image: null }
+      physical: { image: "2026-12-24.png" }
     }
   }
 ];
