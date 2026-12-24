@@ -241,4 +241,14 @@ window.KANJI_DATA = [
       physical: { image: null }
     }
   }
+  ,
+  {
+    date: "2026-12-24",
+    slots: {
+      world: { char: "延", reason: "「延」は、期限をのばし、先へ延ばすことを意味する漢字である。米国と中国は、関税に上限を設けた釜山での貿易合意を6か月延長し、2027年7月10日までとすることで合意した。一方、ロシアとウクライナのクリスマス停戦はこの日発効し、米国による監視の仕組みも始まったと伝えられた。ウクライナ側は、年末年始や正教会のクリスマスを含む休戦期間を越えて停戦を延ばす用意があると表明している。貿易の衝突も戦場の砲火も、解決ではなく期限の先送りによって束の間の静けさを得た。対立の終わりではなく、その「延」長が世界の中心にあった一日を、この一字に象徴する。", sources: [{ label: "US and China agree on 6-month extension of Busan trade pact — Reuters", url: "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/" }, { label: "US to monitor Christmas ceasefire in Ukraine, Kyiv says — Reuters", url: "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/" }, { label: "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios — Reuters", url: "https://www.reuters.com/world/europe/ukraine-ready-extend-ceasefire-past-holidays-zelenskiy-tells-axios-2026-12-23/" }] },
+      japan: { char: "情", reason: "「情」は、物事のありさまや知らせ、人の心の動きを意味する漢字である。この日、中央教育審議会は次期学習指導要領の改定を文部科学相に答申した。生成AIの発展を踏まえ、小学校3年生以降の総合的な探究の時間に「情報の領域」を新設し、中学校には新教科「情報・技術科」を置いて、高校の情報科も内容を大幅に増やす。情報の真偽を見分けるメディアリテラシーの育成や生成AIの活用も、指導要領に初めて明記するよう求めた。次期指導要領は小学校で2030年度、中学校で2031年度から全面実施される見通しである。あふれる「情」報とどう向き合うかを、学校で学ぶ中心に据え直した一日を、この一字に象徴する。", sources: [{ label: "次期学習指導要領、中教審が改定を答申　情報教育を大幅拡充　柔軟な授業編成も可能に — 産経ニュース", url: "https://www.sankei.com/article/20261224-RURHSARUMJNFVMYIIUPUWOQKMY/?outputType=asynd" }, { label: "「情報教育」「多様な子どもへの対応」拡充　学習指導要領改訂を答申 — 日本経済新聞", url: "https://www.nikkei.com/article/DGXZQOUD166R80W6A211C2000000/" }, { label: "30年度以降の学校の教育内容、大枠固まる　指導要領にAIなど明記 — 朝日新聞", url: "https://www.asahi.com/articles/ASVDR1W2NVDRUTIL00TM.html?iref=ogimage_rek" }] },
+      mine: { char: "待" },
+      physical: { image: null }
+    }
+  }
 ];
