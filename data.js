@@ -251,4 +251,44 @@ window.KANJI_DATA = [
       physical: { image: "2026-12-24.png" }
     }
   }
+  ,
+  {
+    "date": "2026-12-25",
+    "slots": {
+      "world": {
+        "char": "聖",
+        "reason": "「聖」は、清らかで尊いこと、神聖なものを意味する漢字である。クリスマスのこの日、ローマ教皇レオ14世はサン・ピエトロ大聖堂でのミサと、バルコニーからの恒例のメッセージで、人工知能の進歩と世界各地の戦争に警鐘を鳴らした。技術の進歩が著しい一方で矛盾も多い時代には良心の目覚めが必要だとし、経済的利益や力の追求に人の命を従わせる傾向を批判した。ウクライナやガザ、スーダンで苦しむ子どもたちにも触れ、力の法ではなく法の力を信じる人々への連帯を呼びかけた。聖なる日に、人間であることの意味を問い直す声が世界へ届いた一日を、この一字に象徴する。",
+        "sources": [
+          {
+            "label": "Pope Leo sounds alarm about AI in Christmas sermon — Reuters",
+            "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/"
+          },
+          {
+            "label": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI — CNN",
+            "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl?cid=external-feeds_iluminar_meta"
+          }
+        ]
+      },
+      "japan": {
+        "char": "膨",
+        "reason": "「膨」は、ふくらむこと、大きくなることを意味する漢字である。この日、政府は2027年度予算案を閣議決定した。一般会計の歳出総額は151兆6587億円で、2026年度当初予算から約29兆円増え、3年連続で過去最大を更新した。防衛費や成長投資、社会保障費、国債の利払い費が押し上げ要因となった一方、税収は99兆7610億円と過去最高を見込み、新規国債発行は40兆円程度の目安に抑えた。あわせて2026年度第2次補正予算案14兆1055億円も決定され、合計は165兆円強に上る。国の支出が一段と「膨」らんだ一日を、この一字に象徴する。",
+        "sources": [
+          {
+            "label": "過去最大151.6兆円、税収99.7兆円　来年度予算案を閣議決定 — 朝日新聞",
+            "url": "https://www.asahi.com/articles/ASVDS5595VDSULFA026M.html?iref=ogimage_rek"
+          },
+          {
+            "label": "政府予算案151.6兆円決定　27年度、過去最大の膨張　防衛・成長投資に重点 — 産経ニュース",
+            "url": "https://www.sankei.com/article/20261225-SMDNPHRT75L5BMNOBJL7K44GWY/"
+          }
+        ]
+      },
+      "mine": {
+        "char": "当"
+      },
+      "physical": {
+        "image": null
+      }
+    }
+  }
 ];
