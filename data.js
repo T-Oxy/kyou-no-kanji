@@ -290,5 +290,48 @@ window.KANJI_DATA = [
         "image": null
       }
     }
+  },
+{
+  "date": "2026-12-26",
+  "slots": {
+    "world": {
+      "char": "再",
+      "reason": "「再」は、再び、もう一度を意味する漢字である。米国が仲介した48時間のクリスマス停戦が期限を迎えた約1時間後、ロシアの弾道ミサイルがウクライナの首都キーウを襲い、1人が亡くなり13人が負傷して病院に運ばれた。ウクライナ空軍は、弾道ミサイルとドローン73機による攻撃で、ドローン56機を撃墜したと発表した。年末年始に計画された三つの停戦のうち最初のものが終わった直後に、攻撃が「再」び始まった一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "Mayor says missiles struck Kyiv after Christmas ceasefire — Reuters",
+          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+        },
+        {
+          "label": "Russian missile attack kills one in Ukraine after Christmas truce ends — Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+        }
+      ]
+    },
+    "japan": {
+      "char": "雪",
+      "reason": "「雪」は、空から降る白い結晶を意味する漢字である。年末の帰省・行楽ラッシュが本格化したこの日、日本海側や北海道を中心に警報級の大雪や暴風雪に見舞われ、日本航空と全日本空輸を合わせて200便を超える欠航が出た。新千歳空港では、札幌と結ぶ列車の運休が相次ぎ乗客が滞留する恐れがあるとして、午後3時55分から午後8時まで到着便の受け入れを一時停止した。今年1月に同空港で計約9000人が滞留した教訓から導入された対策で、実施は初めてだった。師走の移動を「雪」が大きく左右した一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "新千歳空港、到着便受け入れを一時停止…ＪＲの列車大規模運休の教訓から初実施 — 読売新聞（Infoseekニュース）",
+          "url": "https://news.infoseek.co.jp/article/yomiuri_20261226_gyt1t00242/"
+        },
+        {
+          "label": "Heavy snow grounds more than 200 flights in Japan — The Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-grounds-more-than-100-flights-in-japan"
+        },
+        {
+          "label": "Kyodo News Digest: Dec. 26 — Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/95651"
+        }
+      ]
+    },
+    "mine": {
+      "char": "言"
+    },
+    "physical": {
+      "image": null
+    }
   }
+}
 ];
