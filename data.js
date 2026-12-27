@@ -333,5 +333,48 @@ window.KANJI_DATA = [
       "image": null
     }
   }
+},
+{
+  "date": "2026-12-27",
+  "slots": {
+    "world": {
+      "char": "選",
+      "reason": "「選」は、えらぶことを意味する漢字である。セルビアではこの日、前大統領の辞任を受けた大統領選挙の投票が行われた。10月の議会選挙で過半数を得た学生主導の運動が推すベオグラード大学の化学教授が有力とされる一方、長く政権を担ってきた前大統領の政党は投票をボイコットし、投票率は大きく下がると見られた。学生運動が政治の転換を制度へつなげられるかを問う「選」挙の一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion — Moneycontrol",
+          "url": "https://www.moneycontrol.com/world/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion-article-14111969.html"
+        },
+        {
+          "label": "Serbia votes for new president as student movement seeks to cement political transition — Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/europe/serbia-votes-for-new-president-as-student-movement-seeks-to-cement-political-transition/4172149"
+        }
+      ]
+    },
+    "japan": {
+      "char": "寒",
+      "reason": "「寒」は、冷え込みの厳しさを意味する漢字である。強い寒気の影響で、この日朝は全国的に今季一番の冷え込みとなった。北海道・陸別町では最低気温マイナス32.1℃を観測し、12月としては観測史上最も低くなった。東京都心も今季初めて氷点下のマイナス1.0℃となり、冬日となった地点は全国で752地点に上った。日本海側では大雪も続き、年末の列島を「寒」さが覆った一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "今日27日朝は各地で今季一番の冷え込み　東京都心は今季初氷点下　日中も厳しい寒さ — 日本気象協会 tenki.jp",
+          "url": "https://tenki.jp/forecaster/deskpart/2026/12/27/41791.html"
+        },
+        {
+          "label": "強烈寒波 各地で積雪急増　東京都心は今季初の冬日 — khb東日本放送",
+          "url": "https://www.khb-tv.co.jp/news/17168255"
+        },
+        {
+          "label": "日本海側を中心に大雪　あす朝も路面凍結に注意 — FNNプライムオンライン",
+          "url": "https://www.fnn.jp/articles/-/1179796"
+        }
+      ]
+    },
+    "mine": {
+      "char": "送"
+    },
+    "physical": {
+      "image": null
+    }
+  }
 }
 ];
