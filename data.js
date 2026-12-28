@@ -376,5 +376,44 @@ window.KANJI_DATA = [
       "image": null
     }
   }
+},
+{
+  "date": "2026-12-28",
+  "slots": {
+    "world": {
+      "char": "撃",
+      "reason": "「撃」は、打つこと、攻撃することを意味する漢字である。この日、トランプ米大統領は、米軍がキューバの首都ハバナの軍事施設と海軍造船所を精密攻撃し、攻撃用ドローンやミサイルの計画を排除したと発表した。米側はF-35戦闘機による攻撃で、追加の攻撃は予定していないとした。一方、キューバ側は不当な侵略行為で国際法違反だと非難し、施設が損傷して1人が負傷したと伝えた。長く圧力をかけられてきた島国への「撃」が、世界の注目を集めた一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "US strikes on Cuba: What we know so far — Reuters",
+          "url": "https://www.reuters.com/world/americas/us-strikes-cuba-what-we-know-so-far-2026-12-28/"
+        },
+        {
+          "label": "Trump says US military launched precision strike against Cuba — CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-us-military-strike-cuba-6739266"
+        }
+      ]
+    },
+    "japan": {
+      "char": "刑",
+      "reason": "「刑」は、罪に対する罰、とくに刑罰を意味する漢字である。この日朝、法務省は、2016年に神奈川県相模原市の障害者施設「津久井やまゆり園」で入所者19人を殺害し26人に重軽傷を負わせた植松聖死刑囚ら2人の死刑を執行した。事件から10年、死刑確定からも約6年が過ぎ、今年11月には3度目の再審請求が申し立てられていた。山下法相は、慎重な検討を重ねた上で執行命令を出したと説明した。失われた命と残された問いを抱えたまま、「刑」が執行された一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "津久井やまゆり園45人殺傷事件の植松聖死刑囚（36）ら2人の死刑を執行　高市政権下では8月以来2度目｜FNNプライムオンライン",
+          "url": "https://www.fnn.jp/articles/-/1179998"
+        },
+        {
+          "label": "植松聖死刑囚の死刑を執行　津久井やまゆり園、障害者ら45人殺傷｜Infoseekニュース",
+          "url": "https://news.infoseek.co.jp/article/mainichi_20261228k0000m040032000c/"
+        }
+      ]
+    },
+    "mine": {
+      "char": "湯"
+    },
+    "physical": {
+      "image": null
+    }
+  }
 }
 ];
