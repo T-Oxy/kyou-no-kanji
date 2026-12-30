@@ -287,7 +287,7 @@ window.KANJI_DATA = [
         "char": "当"
       },
       "physical": {
-        "image": null
+        "image": "2026-12-25.png"
       }
     }
   },
@@ -330,7 +330,7 @@ window.KANJI_DATA = [
       "char": "言"
     },
     "physical": {
-      "image": null
+      "image": "2026-12-26.png"
     }
   }
 },
@@ -373,7 +373,7 @@ window.KANJI_DATA = [
       "char": "送"
     },
     "physical": {
-      "image": null
+      "image": "2026-12-27.png"
     }
   }
 },
@@ -412,7 +412,7 @@ window.KANJI_DATA = [
       "char": "湯"
     },
     "physical": {
-      "image": null
+      "image": "2026-12-28.png"
     }
   }
 },
@@ -451,7 +451,7 @@ window.KANJI_DATA = [
       "char": "旅"
     },
     "physical": {
-      "image": null
+      "image": "2026-12-29.png"
     }
   }
 },
@@ -490,7 +490,7 @@ window.KANJI_DATA = [
       "char": "軸"
     },
     "physical": {
-      "image": null
+      "image": "2026-12-30.png"
     }
   }
 }
