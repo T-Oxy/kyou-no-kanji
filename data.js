@@ -454,5 +454,44 @@ window.KANJI_DATA = [
       "image": null
     }
   }
+},
+{
+  "date": "2026-12-30",
+  "slots": {
+    "world": {
+      "char": "談",
+      "reason": "「談」は、話し合うこと、相談・交渉を意味する漢字である。前日に米国との外交関係の断絶を宣言したキューバをめぐり、この日、トランプ米大統領は、ルビオ国務長官がキューバ側と「極めて良好な協議」を毎日、毎時間のように続けていると述べた。米国によるハバナの海軍造船所への攻撃を受け、世界各国からはさらなる軍事行動への警告が相次ぎ、国連安全保障理事会でも攻撃への批判が出た。断絶の宣言と、途切れない協議。力による圧力のただなかで「談」の糸だけが細く残された一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "Trump hails 'extremely good' Cuba talks as world warns against more strikes — CNA",
+          "url": "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406"
+        },
+        {
+          "label": "Trump hails 'extremely good' Cuba talks as world warns against more strikes — DAWN",
+          "url": "https://www.dawn.com/news/2054744"
+        }
+      ]
+    },
+    "japan": {
+      "char": "納",
+      "reason": "「納」は、納めること、締めくくって収めることを意味する漢字である。この日、東京証券取引所は2026年最後の取引となる大納会を迎え、日経平均株価は前日比304円65銭高の6万1060円46銭で取引を終えた。年末の終値として初めて6万円を超え、3年連続で最高値を更新し、年間の上げ幅1万720円98銭も過去最大となった。6月に7万2366円の史上最高値を付けた後はAIへの期待と不安で大きく揺れた一年だった。激しく動いた相場が、記録的な高値で一年を「納」めた一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "東証、3年連続で最高値更新　AI関連牽引で6月に7万2000円超えも年後半は失速 — 産経ニュース",
+          "url": "https://www.sankei.com/article/20261230-7ZXYUMNMRZLQBAJD7J2MGOYPTY/?outputType=asynd"
+        },
+        {
+          "label": "日経平均、年内最終日は6万1060円　年間1万円超上昇で過去最大（朝日新聞） — Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/41926be965ee4cda04899d1cdda4a2098f33b1b8"
+        }
+      ]
+    },
+    "mine": {
+      "char": "軸"
+    },
+    "physical": {
+      "image": null
+    }
+  }
 }
 ];
