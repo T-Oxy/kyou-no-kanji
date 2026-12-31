@@ -493,5 +493,44 @@ window.KANJI_DATA = [
       "image": "2026-12-30.png"
     }
   }
+},
+{
+  "date": "2026-12-31",
+  "slots": {
+    "world": {
+      "char": "還",
+      "reason": "「還」は、もとの場所へ戻ること、帰ってくることを意味する漢字である。この日、ロシアとウクライナは米国とアラブ首長国連邦の仲介で捕虜を各350人交換し、今週の交換は計1400人となった。12月15日以来の4回の交換で、ウクライナ側では計1702人が帰還したという。新年を挟む停戦は12月31日から1月2日までとされたが、双方が相手の違反を非難し合い、静かな年越しとはならなかった。戦争の終わりは見えないなかで、それでも多くの兵士が家族のもとへ「還る」一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged — Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+        },
+        {
+          "label": "Russia-Ukraine ceasefire and prisoner exchange — The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged"
+        }
+      ]
+    },
+    "japan": {
+      "char": "嵐",
+      "reason": "「嵐」は、強く吹き荒れる風や、風雨・吹雪を意味する漢字である。大晦日のこの日、札幌管区気象台は、元日から2日にかけて北海道の広い範囲で「数年に一度の猛吹雪」になる可能性があるとして、不要不急の外出を控えるよう呼びかけた。見通しが全くきかなくなり、車が埋まるほどの吹きだまりができる恐れも指摘された。JR北海道は元日に少なくとも295本の運休を決めた。一年を静かに閉じるはずの大晦日に、新年早々の「嵐」への警戒が全国へ広がった一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "「外出控えて」 北海道で元日から暴風雪の恐れ、気象台が注意喚起 — 朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVD02Q6RVD0IIPE005M.html"
+        },
+        {
+          "label": "道内は新年早々の大荒れ予想　道北では車両が埋まる恐れも　不要不急の外出は控えて — 日本気象協会 tenki.jp",
+          "url": "https://tenki.jp/forecaster/kamanyan/2026/12/31/41845.html"
+        }
+      ]
+    },
+    "mine": {
+      "char": "閉"
+    },
+    "physical": {
+      "image": "2026-12-31.png"
+    }
+  }
 }
 ];
