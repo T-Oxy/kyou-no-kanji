@@ -532,5 +532,44 @@ window.KANJI_DATA = [
       "image": "2026-12-31.png"
     }
   }
+},
+{
+  "date": "2027-01-01",
+  "slots": {
+    "world": {
+      "char": "崩",
+      "reason": "「崩」は、山や建物などが崩れ落ちることを意味する漢字である。インド側カシミールのヒマラヤ山中、グレーズ渓谷の村を12月27日に大規模な雪崩が襲い、家々が雪に埋もれて通信も途絶えた。被害が当局に伝わったのは数日後のことで、連邦大臣は少なくとも65人が死亡したと発表した。元日のこの日も、深い雪と厳しい寒さのなかで救助隊が生存者と遺体の捜索を続け、空軍のヘリコプターが危険な地域から81人を避難させた。正確な死者数はなお確定していない。新年の始まりに、雪に「崩」れた村の捜索が続いた一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site — Reuters",
+          "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+        },
+        {
+          "label": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 — CNN",
+          "url": "https://www.cnn.com/2027/01/01/asia/avalanche-kashmir-search-survivors-intl?cid=external-feeds_iluminar_meta"
+        }
+      ]
+    },
+    "japan": {
+      "char": "雪",
+      "reason": "「雪」は、空から降る白い結晶を意味する漢字である。元日のこの日、急速に発達する低気圧の影響で北海道は広い範囲で暴風雪となり、JR北海道は特急38本、快速エアポート61本、普通・快速201本の計300本の運休を決めた。札幌圏では終日、列車の本数を減らして運転し、終電も繰り上げられた。函館線や釧網線などでは区間によって終日運休となり、正月の移動は大きく乱れた。一年の始まりを静かに迎えるはずの元日に、北の大地では「雪」が暮らしと交通を覆った一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "【JR最新情報】特急など300本が運休 “暴風雪”で札幌圏は終日の間引き運転 ”エアポート”も対象で終電は繰り上げ…函館線の小樽～長万部間も見合わせ〈北海道〉 — FNNプライムオンライン",
+          "url": "https://www.fnn.jp/articles/-/1181535"
+        },
+        {
+          "label": "JR北海道、300本の運休を決定　暴風雪による荒天予想で（毎日新聞） — Infoseekニュース",
+          "url": "https://news.infoseek.co.jp/article/mainichi_20270101k0000m040078000c/"
+        }
+      ]
+    },
+    "mine": {
+      "char": "始"
+    },
+    "physical": {
+      "image": null
+    }
+  }
 }
 ];
