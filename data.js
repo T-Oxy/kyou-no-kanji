@@ -571,5 +571,44 @@ window.KANJI_DATA = [
       "image": null
     }
   }
+},
+{
+  "date": "2027-01-02",
+  "slots": {
+    "world": {
+      "char": "再",
+      "reason": "「再」は、再び、もう一度を意味する漢字である。米国とイスラエルは元日にイランへの大規模な攻撃を再開し、2日にはフォルドゥとイスファハンの核施設が攻撃を受けたとイラン側が国際原子力機関（IAEA）に通知した。イランは地域各地へ報復攻撃を行い、数か月続いた「戦争でも平和でもない」状態は崩れた。新年の始まりに、止まっていたはずの戦火が「再」び燃え上がった一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "IAEA says Iran's Isfahan nuclear complex was hit in attacks — Reuters",
+          "url": "https://www.reuters.com/world/middle-east/iaea-says-irans-isfahan-nuclear-complex-was-hit-attacks-2027-01-02/"
+        },
+        {
+          "label": "With strikes on Cuba and Iran Trump looks past risks to his legacy — Reuters",
+          "url": "https://www.reuters.com/world/us/with-strikes-cuba-iran-trump-looks-past-risks-his-legacy-2027-01-02/"
+        }
+      ]
+    },
+    "japan": {
+      "char": "襷",
+      "reason": "「襷」は、駅伝で走者が次の走者へ渡す布の帯を意味する漢字である。第103回箱根駅伝の往路では、早稲田大が5時間29分30秒で19年ぶり14度目の往路優勝を果たした。1区14位の出遅れから2区で13人抜きして首位に立ち、4位で受けた山登りの5区では工藤慎作選手が3人を抜いて逆転した。出雲、全日本に続く学生駅伝3冠へ王手をかけた。順位が目まぐるしく入れ替わるなか、「襷」がつながれて山を越えた一日を、この一字に象徴する。",
+      "sources": [
+        {
+          "label": "早稲田大が19年ぶり往路優勝　2位中央大、3位国学院大　箱根駅伝 — 4years.（朝日新聞）",
+          "url": "https://4years.asahi.com/article/17175979"
+        },
+        {
+          "label": "箱根駅伝、早稲田大が19年ぶり往路優勝　山上り5区・工藤慎作で逆転 — 日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQODH0202A0S7A100C2000000/"
+        }
+      ]
+    },
+    "mine": {
+      "char": "歩"
+    },
+    "physical": {
+      "image": null
+    }
+  }
 }
 ];
